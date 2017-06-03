@@ -3,14 +3,15 @@
 ```
 $ cd [GODOT-ROOT]/modules/FireBase/
 ```
-copy your `google-services.json` file to `[GODOT-ROOT]/platform/android/java/` and edit file `modules/FireBase/config.py` at line 17
+Get your `google-services.json` file from `firebase.com`, Now copy your `google-services.json` to `[GODOT-ROOT]/platform/android/java/` and edit `modules/FireBase/config.py` at line 17
 
 ```
 env.android_add_default_config("applicationId 'com.your.appid'")
 ```
 
-replay `com.your.appid` with you android application id.
+And replace `com.your.appid` with you android application id.
 
+# Customizing
 Now to remove some features from **GodotFireBase** module, edit `modules/FireBase/godot-firebase-config.json` and set false to it like shown below, which removes `FireBase Authentication` and `Invites`.
 ```
 {
