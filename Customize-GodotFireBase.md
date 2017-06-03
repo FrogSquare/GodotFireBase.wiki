@@ -23,7 +23,7 @@ Now to remove some features from **GodotFireBase** module, edit `modules/FireBas
 "Notification"	 : true,
 "Storage"	 : true,
 
-"Auth"		 : {
+"AuthConfig"		 : {
 			"Google" : true,
 
 			"Facebook" : true,
