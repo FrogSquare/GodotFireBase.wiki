@@ -17,34 +17,17 @@ Now to remove some features from **GodotFireBase** module, edit `modules/FireBas
 {
         "Analytics": true,
         "AdMob" : true,
-        "Authentication" : true,
         "Invites" : true,
         "RemoteConfig" : true,
         "Notification" : true,
         "Storage" : true,
+        "Firestore" : true,
 
-        "AuthConf" :
-        {
-                "Google" : true,
-                "Twitter" : true,
-                "Facebook" : true,
-                "FacebookAppId" : "1234566789875"
-        },
-
-        "Ads" :
-        {
-                "BannerAd" : true,
-                "BannerGravity" : "BOTTOM",
-                "BannerAdId" : "",
-
-                "InterstitialAd" : true,
-                "InterstitialAdId" : "",
-
-                "RewardedVideoAd" : true,
-                "RewardedVideoAdId" : ""
-        }
+        "Authentication" : true,
+        "AuthGoogle" : true,
+        "AuthFacebook" : false,
+        "AuthTwitter" : false
 }
-
 ```
 And to generate project files run `$ python3 setup.py` which will generate our new project files, Now you can follow godot's [Export to Android](https://godot.readthedocs.io/en/stable/development/compiling/compiling_for_android.html) docs to create `.apk` template file.
 
